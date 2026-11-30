@@ -1,0 +1,21 @@
+
+alunos = int(input("Quantidade de alunos: "))
+monitores = int(input("Quantidade de monitores: "))
+convidados = int(input("Quantidade de convidados: "))
+
+total = alunos + monitores + convidados
+
+print("\n=== RESULTADO DO EVENTO ===")
+print(f"Total de pessoas: {total}")
+
+if total <= 100 and convidados <= 20:
+    print("Inscrição permitida! Todos podem participar.")
+
+elif total > 100 and convidados > 20:
+    print("Inscrição não permitida: o limite de 100 ingressos e o limite de 20 convidados foram ultrapassados.")
+
+elif total > 100:
+    print("Inscrição não permitida: o limite de 100 ingressos foi ultrapassado.")
+
+else:
+    print("Inscrição não permitida: o limite de 20 convidados foi ultrapassado.")
